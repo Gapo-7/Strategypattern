@@ -17,7 +17,7 @@ public class Main {
         gameContext.setDifficulty(medium);
         gameContext.executeDifficulty();
 
-        // Меняем стратегию на сложную
+       
         System.out.println("\nChoosing Hard Difficulty:");
         gameContext.setDifficulty(hard);
         gameContext.executeDifficulty();
